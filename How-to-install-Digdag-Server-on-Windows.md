@@ -26,13 +26,11 @@ Embulk v0.9 series runs on Java 8
 ```bash
 C:\WINDOWS\system32>choco install jre8
 ```
-
 ## Postgresql
 You will be asked to provide password for postgres user.
 ```bash
 C:\WINDOWS\system32>choco install postgresql
 ```
-
 ## Digdag
 http://docs.digdag.io/getting_started.html
 ```bash
@@ -187,7 +185,7 @@ database.database = digdag
  
 c:\ProgramData\digdag>
 ```
-## Create log folder
+## Create log folders
 ```bash
 mkdir logs
 mkdir logs/tasklogs
@@ -201,7 +199,7 @@ Validate if you can access UI(http://localhost:65432/) without any problem
 ## Register Digdag as a windows service
 Instructions from http://yajsw.sourceforge.net/
 1. Download yajsw
-Download: https://sourceforge.net/projects/yajsw
+<br>Download: https://sourceforge.net/projects/yajsw
 2. Copy downloaded file and Unzip to C:\ProgramData\digdag\ServiceWrapper folder
 ```bash
 c:\ProgramData\digdag\ServiceWrapper>dir
@@ -231,27 +229,27 @@ c:\ProgramData\digdag\ServiceWrapper>dir
 08/12/2018  11:24 AM                91 yajsw.policy.txt
 ```
 3. Start digdag in server-mode
-If you didn't stop the previous exectuion, you can use that.
+<br>If you didn't stop the previous exectuion, you can use that.
 4. Check PID using Task Manager
-Locate java.exe from Task Manager. If you find two the one with bigger size is the right. Smaller one is a java update process.
+<br>Locate java.exe from Task Manager. If you find two the one with bigger size is the right. Smaller one is a java update process.
 ```bash
 c:\ProgramData\digdag\ServiceWrapper>tasklist /v | findstr /i "java"
 java.exe   50560 Services    0     38,184 K Unknown      N/A    0:27:27 N/A
 java.exe   51312 Services    0    105,816 K Unknown      N/A    0:09:15 N/A
 ```
 5. Execute genConfig.bat
-genConfig.bat <PID from previous Step>
+<br>51312 is the PID from previous Step.
 ```bash
 c:\ProgramData\digdag\ServiceWrapper>cd bat
 c:\ProgramData\digdag\ServiceWrapper\bat>genConfig.bat 51312
 ```
 6. Stop digdag
-Kill process from task manager or ctrl+c from the cmd where you start digdag in server-mode
+<br>Kill process from task manager or ctrl+c from the cmd where you start digdag in server-mode
 7. Edit config file - wrapper.conf
-C:\ProgramData\digdag\ServiceWrapper\conf\wrapper.conf
-If you want to access DB using windows authentication, you need to use a windows account with DB access privilege.
-* wrapper.ntservice.account=DigdagServerAccount
-* wrapper.ntservice.password=MYPWD
+<br>C:\ProgramData\digdag\ServiceWrapper\conf\wrapper.conf
+<br>If you want to access DB using windows authentication, you need to use a windows account with DB access privilege.
+   * wrapper.ntservice.account=DigdagServerAccount
+   * wrapper.ntservice.password=MYPWD
 ```bash
 #********************************************************************
 # working directory
