@@ -93,7 +93,7 @@ Use `<command> --help` to see detailed usage of a command.
 ## Embulk
 https://github.com/embulk/embulk#windows
 ```bash
-owerShell -Command "& {[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::TLS12; mkdir -Force $env:ALLUSERSPROFILE\digdag\bin; Invoke-WebRequest http://dl.embulk.org/embulk-latest.jar -OutFile $env:ALLUSERSPROFILE\digdag\bin\embulk.bat}"
+PowerShell -Command "& {[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::TLS12; mkdir -Force $env:ALLUSERSPROFILE\digdag\bin; Invoke-WebRequest http://dl.embulk.org/embulk-latest.jar -OutFile $env:ALLUSERSPROFILE\digdag\bin\embulk.bat}"
 ```
 Above command downloads a file named embulk.bat to a folder c:\ProgramData\digdag\bin.
 Run embulk --help to check if embulk installed successfully.
