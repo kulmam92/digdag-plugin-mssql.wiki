@@ -39,7 +39,7 @@ PowerShell -Command "& {[Net.ServicePointManager]::SecurityProtocol = [Net.Secur
 setx PATH "%PATH%;%ALLUSERSPROFILE%\digdag\bin"
 ```
 Above command downloads a file named digdag.bat to a folder c:\ProgramData\digdag\bin.
-After reopen your command window, run digdag --help to check if digdag installed successfully.
+After reopen your command window, run digdag --help to check if digdag was installed successfully.
 ```bash
 C:\WINDOWS\system32>digdag --help
 2018-11-04 10:03:26 -0800: Digdag v0.9.31
@@ -96,7 +96,7 @@ https://github.com/embulk/embulk#windows
 PowerShell -Command "& {[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::TLS12; mkdir -Force $env:ALLUSERSPROFILE\digdag\bin; Invoke-WebRequest http://dl.embulk.org/embulk-latest.jar -OutFile $env:ALLUSERSPROFILE\digdag\bin\embulk.bat}"
 ```
 Above command downloads a file named embulk.bat to a folder c:\ProgramData\digdag\bin.
-Run embulk --help to check if embulk installed successfully.
+Run embulk --help to check if embulk was installed successfully.
 ## JDBC driver for SQL Server
 https://docs.microsoft.com/en-us/sql/connect/jdbc/download-microsoft-jdbc-driver-for-sql-server?view=sql-server-2017
 Download, unzip and copy below two files to a folder of your choice(i.e. c:\utils\drivers).
