@@ -210,8 +210,9 @@ c:\ProgramData\digdag>
 ## Create log folders
 ```bash
 mkdir logs
-mkdir logs/tasklogs
-mkdir logs/accesslogs
+cd logs
+mkdir tasklogs
+mkdir accesslogs
 ```
 ## Start Digdag in Server-mode
 ```bash
