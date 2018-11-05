@@ -9,7 +9,7 @@ Postgresql | Mandatory | Digdag repository<br>Digdag stores all data in a databa
 Digdag | Mandatory | SIMPLE, OPEN SOURCE, MULTI-CLOUD WORKFLOW ENGINE<br>https://www.digdag.io/
 Embulk | Mandatory | Embulk is a open-source bulk data loader that helps data transfer between various databases, storages, file formats, and cloud services.<br>http://www.embulk.org/docs/
 JDBC driver for SQL Server | Mandatory | Both embulk and digdag are developed using Jruby and need JDBC driver to query SQL server.<br>https://docs.microsoft.com/en-us/sql/connect/jdbc/download-microsoft-jdbc-driver-for-sql-server?view=sql-server-2017
-SQL Server Native Client | Mandatory | Need to use "native" insert mode of Embulk.<br>https://docs.microsoft.com/en-us/sql/relational-databases/native-client/sql-server-native-client?view=sql-server-2017<br>https://docs.microsoft.com/en-us/sql/connect/odbc/download-odbc-driver-for-sql-server?view=sql-server-2017
+SQL Server Native Client | Mandatory | Need this to use "native" insert mode of Embulk<br>https://github.com/embulk/embulk-output-jdbc/tree/master/embulk-output-sqlserver<br>_"native" means bulk insert using native client. It is faster than "normal". It requires both SQL Server JDBC driver and SQL Server Native Client (or newer version of Microsoft ODBC Driver)._<br>https://docs.microsoft.com/en-us/sql/relational-databases/native-client/sql-server-native-client?view=sql-server-2017<br>https://docs.microsoft.com/en-us/sql/connect/odbc/download-odbc-driver-for-sql-server?view=sql-server-2017
 Python | Optional | For python operator<br>https://www.python.org/downloads
 Pip | Optional | pip is a package management system used to install and manage software packages written in Python.
 Pyodbc | Optional | DB access<br>https://github.com/mkleehammer/pyodbc
@@ -123,10 +123,8 @@ c:\Util\drivers>
 ```
 ## SQL Server Native Client
 Download the latest version of odbc and install it
-
-https://docs.microsoft.com/en-us/sql/connect/odbc/download-odbc-driver-for-sql-server?view=sql-server-2017
-
-Make sure that you select **ODBC Driver for SQL Server SDK** to be installed.
+<br>https://docs.microsoft.com/en-us/sql/connect/odbc/download-odbc-driver-for-sql-server?view=sql-server-2017
+<br>Make sure that you select **ODBC Driver for SQL Server SDK** to be installed.
 ## Python
 Run cmd as admin mode and install python using choco.
 ```bash
