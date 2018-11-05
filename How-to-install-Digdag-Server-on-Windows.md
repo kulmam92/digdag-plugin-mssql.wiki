@@ -35,11 +35,10 @@ C:\WINDOWS\system32>choco install postgresql
 http://docs.digdag.io/getting_started.html
 ```bash
 PowerShell -Command "& {[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::TLS12; mkdir -Force $env:ALLUSERSPROFILE\digdag\bin; Invoke-WebRequest http://dl.digdag.io/digdag-latest.jar -OutFile $env:ALLUSERSPROFILE\digdag\bin\digdag.bat}"
-
-setx PATH "%PATH%;%ALLUSERSPROFILE%\digdag\bin"
 ```
 Above command downloads a file named digdag.bat to a folder c:\ProgramData\digdag\bin.
-After reopen your command window, run digdag --help to check if digdag was installed successfully.
+<br>Add c:\ProgramData\digdag\bin to system path
+<br>After reopen your command window, run digdag --help to check if digdag was installed successfully.
 ```bash
 C:\WINDOWS\system32>digdag --help
 2018-11-04 10:03:26 -0800: Digdag v0.9.31
