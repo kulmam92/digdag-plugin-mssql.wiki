@@ -99,7 +99,7 @@ Above command downloads a file named embulk.bat to a folder c:\ProgramData\digda
 Run embulk --help to check if embulk was installed successfully.
 ## JDBC driver for SQL Server
 https://docs.microsoft.com/en-us/sql/connect/jdbc/download-microsoft-jdbc-driver-for-sql-server?view=sql-server-2017
-Download, unzip and copy below two files to a folder of your choice(i.e. c:\utils\drivers).
+<br>Download, unzip and copy below two files to a folder of your choice(i.e. c:\utils\drivers).
 * mssql-jdbc-7.0.0.jre8.jar
 * sqljdbc_auth.dll - choose the right version based on your os
 
@@ -319,7 +319,18 @@ wrapper.java.additional.4 = -Xverify:none
    * Check you can access UI(http://localhost:65432/)
 9. Verify from windows service manager
 ```bash
-sc qc digdag
+C:\WINDOWS\system32>sc query digdag
+
+SERVICE_NAME: digdag
+        TYPE               : 10  WIN32_OWN_PROCESS
+        STATE              : 4  RUNNING
+                                (STOPPABLE, NOT_PAUSABLE, ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0  (0x0)
+        SERVICE_EXIT_CODE  : 0  (0x0)
+        CHECKPOINT         : 0x0
+        WAIT_HINT          : 0x0
+
+C:\WINDOWS\system32>sc qc digdag
 [SC] QueryServiceConfig SUCCESS
 
 SERVICE_NAME: digdag
@@ -333,4 +344,4 @@ SERVICE_NAME: digdag
         DEPENDENCIES       :
         SERVICE_START_NAME : DigdagServerAccount
 ```
-10. Restart desktop and check if you digdag service is running
+10. Restart desktop and check if digdag service is running
