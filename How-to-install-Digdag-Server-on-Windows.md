@@ -258,7 +258,7 @@ c:\ProgramData\digdag\ServiceWrapper>dir
 ```bash
 c:\ProgramData\digdag\ServiceWrapper>tasklist /v | findstr /i "java"
 java.exe   50560 Services    0     38,184 K Unknown      N/A    0:27:27 N/A
-java.exe   51312 Services    0    105,816 K Unknown      N/A    0:09:15 N/A
+java.exe   51312 Console     0    105,816 K Unknown      N/A    0:09:15 N/A
 ```
 5. Execute genConfig.bat
 <br>51312 is the PID from previous Step.
