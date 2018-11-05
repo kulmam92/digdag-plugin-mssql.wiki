@@ -334,6 +334,7 @@ wrapper.java.additional.3 = -XX:TieredStopAtLevel=1
 wrapper.java.additional.4 = -Xverify:none
 ```
 8. Test setting
+   * Run CMD as administrator privilege
    * Goto C:\ProgramData\digdag\ServiceWrapper\bat
    * Execute your wrapped application as console application by calling runConsole.bat
    * Check you can access UI(http://localhost:65432/)
