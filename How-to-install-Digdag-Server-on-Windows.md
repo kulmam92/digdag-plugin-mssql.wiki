@@ -31,6 +31,26 @@ You will be asked to provide password for postgres user.
 ```bash
 C:\WINDOWS\system32>choco install postgresql
 ```
+If you encounter "Failed to load SQL Modules into database Cluster" error.
+* Uninstall postgresql by running "C:\Program Files\PostgreSQL\10\uninstall-postgresql.exe"
+* Download installer manually from https://www.postgresql.org/download/windows/
+* Run cmd as adminstrator
+```bash
+C:\WINDOWS\system32>net user postgres /add
+C:\WINDOWS\system32>net user postgres postgresql@1
+C:\WINDOWS\system32>net localgroup administrators postgres /add
+C:\WINDOWS\system32>net localgroup "Power Users" postgres /add
+C:\WINDOWS\system32>runas /user:postgres cmd.exe
+```
+* Run this in the new cmd window
+```bash
+C:\WINDOWS\system32>C:\Download\postgresql-9.4.14-1-windows-x64.exe
+```
+Finish installation
+* Delete postgres os user
+```bash
+C:\WINDOWS\system32>net user postgres /delete
+```
 ## Digdag
 http://docs.digdag.io/getting_started.html
 ```bash
