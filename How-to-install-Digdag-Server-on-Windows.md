@@ -182,9 +182,14 @@ CREATE USER
 postgres=# CREATE DATABASE digdag WITH OWNER digdag;
 CREATE DATABASE
 postgres=# \c digdag
-postgres=# GRANT ALL PRIVILEGES ON ALL TABLES IN SCHEMA public TO digdag;
-postgres=# CREATE EXTENSION "uuid-ossp";
-postgres=# ALTER USER digdag WITH SUPERUSER;
+You are now connected to database "digdag" as user "postgres".
+digdag=# GRANT ALL PRIVILEGES ON ALL TABLES IN SCHEMA public TO digdag;
+GRANT
+digdag=# CREATE EXTENSION "uuid-ossp";
+CREATE EXTENSION
+digdag=# ALTER USER digdag WITH SUPERUSER;
+ALTER ROLE
+digdag=# \q
 ```
 ## Create Digdag Server configuration file
 Make the following and place it on c:\ProgramData\digdag.
